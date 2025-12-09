@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Registration</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Online Registration</h2>
+
+    <form id="regForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email ID" required>
+        <input type="text" id="mobile" placeholder="Mobile Number" required>
+
+        <select id="course" required>
+            <option value="">Select Course</option>
+            <option>Computer Science</option>
+            <option>Information Science</option>
+            <option>Electronics</option>
+        </select>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+</body>
+</html>
